@@ -13,6 +13,7 @@ return {
           "javascript",
           "typescript",
           "lua",
+          "python",
           "json",
           "html",
           "css",

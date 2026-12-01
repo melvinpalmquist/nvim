@@ -13,6 +13,15 @@ return {
     end
   },
 
+  -- Install the Python language server and formatter automatically.
+  {
+    "WhoIsSethDaniel/mason-tool-installer.nvim",
+    dependencies = { "williamboman/mason.nvim" },
+    opts = {
+      ensure_installed = { "pyright", "ruff" },
+    },
+  },
+
   -- Mason LSP config for other servers (not angularls)
   {
     "williamboman/mason-lspconfig.nvim",
@@ -48,6 +57,11 @@ return {
 
       -- Lua LSP example
       lspconfig.lua_ls.setup({
+        capabilities = capabilities,
+      })
+
+      -- Python language server
+      lspconfig.pyright.setup({
         capabilities = capabilities,
       })
 

@@ -16,6 +16,7 @@ return {
       yaml = {'prettier'},
       sh = {'beautysh'},
       zsh = {'beautysh'},
+      python = {'ruff_format'},
     },
     format_on_save = function(bufnr)
       -- Disable autoformat for files in a certain path

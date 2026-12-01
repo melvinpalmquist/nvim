@@ -1,3 +1,6 @@
+-- Keep the separately installed Copilot package inactive.
+vim.g.copilot_enabled = false
+
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not vim.loop.fs_stat(lazypath) then
   vim.fn.system({
